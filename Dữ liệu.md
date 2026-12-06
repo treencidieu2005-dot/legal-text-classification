@@ -1,7 +1,5 @@
 # Code & Dữ liệu Thực nghiệm — Phân loại Văn bản Pháp lý
 
-Kho lưu trữ phục vụ mục **(iii) Link GitHub** (code & dữ liệu thực nghiệm) cho bài tiểu luận môn **Nhập môn học máy** (GVHD: **TS. Lê Quang Hùng** — `lequanghung@qnu.edu.vn`).
-
 ## 1. Code thực nghiệm
 * File notebook `.ipynb` trên Google Colab thực hiện tiền xử lý dữ liệu, trích xuất đặc trưng TF-IDF (`max_features=5000`, `ngram_range=(1, 2)`, `stop_words='english'`, `sublinear_tf=True`) và huấn luyện/đánh giá các mô hình.
 
