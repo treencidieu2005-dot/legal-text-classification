@@ -9,7 +9,7 @@
 * `Dữ liệu.md`: Thông tin về tập dữ liệu thực nghiệm, nguồn tải và quy trình xử lý dữ liệu.
 * `tfidf_vectorizer.joblib` & `bilstm_tokenizer.joblib`: Bộ biến đổi đặc trưng TF-IDF và bộ mã hóa chuỗi từ vựng cho mô hình BiLSTM.
 * `model_1_multinomial_nb.joblib`, `model_2_linearsvc.joblib`, `model_3_logistic_regression.joblib`: Các mô hình học máy truyền thống đã lưu.
-* *Lưu ý về mô hình `BiLSTM + Softmax` (`.keras`):* Do tệp mô hình học sâu có dung lượng lớn vượt quá giới hạn tải trực tiếp qua trình duyệt trên GitHub nên không đính kèm trực tiếp trong kho này; có thể huấn luyện lại trực tiếp trong `Code.ipynb` *(hoặc dán thêm link Google Drive tại đây nếu bạn lưu riêng: [DÁN_LINK_GOOGLE_DRIVE_NEU_CO])*.
+* *Lưu ý về mô hình `BiLSTM + Softmax` (`.keras`):* Do tệp mô hình học sâu có dung lượng lớn vượt quá giới hạn tải trực tiếp qua trình duyệt trên GitHub nên không đính kèm trực tiếp trong kho này; có thể huấn luyện lại trực tiếp trong `Code.ipynb` *
 
 ## 3. Kết quả thực nghiệm trên tập kiểm thử (1.901 mẫu)
 | Mô hình / Kịch bản | Accuracy | Macro-F1 | Weighted-F1 |
